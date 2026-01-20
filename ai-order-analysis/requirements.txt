@@ -1,0 +1,27 @@
+# 核心依赖
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 数据库
+sqlalchemy>=2.0.0
+
+# 数据验证
+pydantic>=2.5.0
+
+# 任务调度
+apscheduler>=3.10.0
+
+# 报告生成
+jinja2>=3.1.0
+matplotlib>=3.8.0
+openpyxl>=3.1.0
+markdown>=3.5.0
+
+# 工具
+python-dotenv>=1.0.0
+loguru>=0.7.0

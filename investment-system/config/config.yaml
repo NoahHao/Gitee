@@ -4,7 +4,7 @@ wechat:
   serverchan:
     # 填入你的Server酱SendKey
     # 获取地址：https://sct.ftqq.com/
-    sendkey: "SCT310307TUvrwVRMtblk5zp3ZxmxHmWLm"
+    sendkey: "自行设定"
 
 # 数据库配置
 database:

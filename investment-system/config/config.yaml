@@ -1,0 +1,43 @@
+# 微信通知配置
+wechat:
+  # 使用Server酱推送（推荐）
+  serverchan:
+    # 填入你的Server酱SendKey
+    # 获取地址：https://sct.ftqq.com/
+    sendkey: "SCT310307TUvrwVRMtblk5zp3ZxmxHmWLm"
+
+# 数据库配置
+database:
+  path: "./data/investment.db"
+
+# HIBOR数据收集配置
+hibor:
+  # 更新时间（24小时制，时区：Asia/Shanghai）
+  update_hour: 09
+  update_minute: 30
+  # 数据来源：hkma（香港金管局）或 bloomberg
+  source: "hkma"
+
+# 决策策略配置
+strategy:
+  # 移动平均线窗口期
+  ma_window: 30
+  # 触发条件：当前值 > MA值
+  condition: "greater_than"
+
+# 定时任务配置
+scheduler:
+  # 是否启用定时任务
+  enabled: true
+  # 任务名称
+  task_name: "InvestmentAnalysis"
+  # 每天执行时间（24小时制）
+  daily:
+    hour: 9
+    minute: 55
+  # 间隔执行时间（分钟）- 可选，用于测试
+  interval:
+    enabled: false
+    minutes: 1
+  # 非阻塞模式（true=后台运行，false=阻塞主线程）
+  non_blocking: true
